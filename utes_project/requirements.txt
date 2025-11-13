@@ -1,0 +1,2 @@
+python>=3.10
+pip install numpy pandas scikit-learn scikit-fuzzy tensorflow==2.13.0 keras matplotlib seaborn surprise tqdm
